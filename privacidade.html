@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade · Alfred</title>
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header><a href="index.html" class="marca">Alfred</a><nav><a href="privacidade.html">Privacidade</a><a href="termos.html">Termos</a></nav></header>
+<main>
+<h1>Política de Privacidade</h1>
+<p class="data">Última atualização: 11 de dezembro de 2026</p>
+
+<p>O Alfred é um assistente de voz para salas e reuniões. Esta política explica quais dados ele usa, para quê, onde ficam guardados e como você pode apagá-los.</p>
+
+<h2>1. Quais dados o Alfred usa</h2>
+<ul>
+  <li><strong>Áudio da sala.</strong> O aparelho do Alfred ouve a sala para reconhecer o nome "Alfred" e os pedidos feitos a ele. O áudio é enviado ao servidor do Alfred para virar texto e não é gravado como áudio.</li>
+  <li><strong>Transcrição em texto.</strong> O texto da conversa da sala, com data, hora e "falante N" (sem nomes), é guardado por até 30 dias e depois apagado automaticamente. O aparelho mostra na tela um aviso enquanto está gravando.</li>
+  <li><strong>Resumo da sala.</strong> Tópicos, decisões, pendências e itens que alguém pediu explicitamente para lembrar.</li>
+  <li><strong>Dados da sua Conta Google</strong>, só se você conectar a conta (veja a seção 3).</li>
+</ul>
+
+<h2>2. Para que os dados são usados</h2>
+<p>Somente para o Alfred responder aos pedidos de quem está na sala: responder perguntas, criar lembretes, preparar resumos e, se você conectar a Conta Google, consultar e organizar sua agenda e seus e-mails a seu pedido. Os dados não são vendidos, não são usados para publicidade e não são usados para treinar modelos de inteligência artificial.</p>
+
+<h2>3. Dados do Google (Google Agenda e Gmail)</h2>
+<p>Se você conectar sua Conta Google, o Alfred pede apenas estas permissões:</p>
+<ul>
+  <li><strong>Agenda</strong> (<code>calendar.events</code>): ver, criar, alterar e cancelar compromissos quando você pede por voz.</li>
+  <li><strong>Gmail, leitura</strong> (<code>gmail.readonly</code>): buscar e ler e-mails quando você pede, por exemplo "tenho e-mail novo do João?".</li>
+  <li><strong>Gmail, rascunhos e envio</strong> (<code>gmail.compose</code>): criar rascunhos e enviar e-mails que você ditou.</li>
+</ul>
+<p>Enviar e-mail, convidar pessoas ou cancelar compromissos sempre exige a sua confirmação falada antes. O Alfred lê dados do Google apenas no momento em que um pedido precisa deles e não mantém cópia de e-mails nem de compromissos. Fica guardado apenas o token de acesso, num arquivo protegido no computador onde o servidor do Alfred roda.</p>
+<p><strong>Uso limitado.</strong> O uso e a transferência, para qualquer outro aplicativo, de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Os dados do Google não são usados para publicidade, não são vendidos, não são usados para treinar modelos de IA e não são lidos por pessoas, exceto com o seu consentimento expresso, por exigência legal ou por segurança.</p>
+
+<h2>4. Com quem os dados são compartilhados</h2>
+<p>Para funcionar, o Alfred envia trechos estritamente necessários a estes provedores, que atuam como operadores:</p>
+<ul>
+  <li><strong>AssemblyAI</strong>: transforma o áudio da sala em texto.</li>
+  <li><strong>Anthropic (Claude)</strong>: entende o pedido e escreve a resposta. Pode receber o texto do pedido, o resumo da sala e, quando você pede, o conteúdo relevante da agenda ou de um e-mail.</li>
+  <li><strong>ElevenLabs</strong>: transforma a resposta em voz.</li>
+</ul>
+<p>Nenhum outro compartilhamento é feito.</p>
+
+<h2>5. Onde os dados ficam e por quanto tempo</h2>
+<ul>
+  <li>Transcrição: até 30 dias, depois apagada automaticamente.</li>
+  <li>Resumo da sala e itens lembrados: até você pedir para esquecer ou apagar.</li>
+  <li>Token da Conta Google: até você desconectar a conta.</li>
+</ul>
+<p>Os dados ficam no computador onde o servidor do Alfred roda, em arquivos com acesso restrito ao dono do computador.</p>
+
+<h2>6. Seus direitos e como apagar</h2>
+<ul>
+  <li>Pedir ao Alfred para esquecer um item lembrado.</li>
+  <li>Desconectar a Conta Google a qualquer momento em <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>. O token deixa de valer na hora.</li>
+  <li>Pedir acesso, correção ou exclusão dos seus dados pelo contato abaixo, conforme a Lei Geral de Proteção de Dados (LGPD).</li>
+</ul>
+
+<h2>7. Contato</h2>
+<p>Responsável: Guilherme Pasquetti. E-mail: <a href="mailto:guilherme.pasquetti@gmail.com">guilherme.pasquetti@gmail.com</a>.</p>
+
+<h2>8. Mudanças nesta política</h2>
+<p>Se esta política mudar, a data no topo será atualizada. Mudanças que ampliem o uso de dados do Google pedirão um novo consentimento.</p>
+</main>
+</body>
+</html>
